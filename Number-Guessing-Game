@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial;text-align:center;margin-top:50px">
+<h2>Number Guessing Game</h2>
+<p>1 to 100 madhe number guess kar</p>
+<input id="g" type="number" style="font-size:20px;padding:10px">
+<button onclick="check()" style="font-size:20px;padding:10px">Guess</button>
+<p id="r"></p>
+<script>
+let n=Math.floor(Math.random()*100)+1,c=0;
+function check(){c++;let v=+g.value;
+r.innerText=v==n?"Barobar! "+c+" try madhe jinkli 🎉":v<n?"Motha number sang":"Lahan number sang";}
+</script>
+</body>
+</html>
