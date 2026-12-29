@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial;text-align:center;margin-top:40px">
+<h2>AI Fake Identity Screening</h2>
+<input id="age" type="number" placeholder="Account age (days)"><br><br>
+<input id="followers" type="number" placeholder="Followers"><br><br>
+<input id="following" type="number" placeholder="Following"><br><br>
+<input id="posts" type="number" placeholder="Total posts"><br><br>
+<button onclick="check()" style="padding:10px 20px">Check Profile</button>
+<h3 id="r"></h3>
+<script>
+function check(){
+let s=0;
+if(age.value<30)s+=30;
+if(posts.value<3)s+=25;
+if(following.value>followers.value*3)s+=25;
+if(followers.value<10)s+=20;
+r.innerText=s>=50?"⚠️ Fake Profile Risk: "+s+"%":"✅ Real Profile, Fake Risk: "+s+"%";
+}
+</script>
+</body>
+</html>
